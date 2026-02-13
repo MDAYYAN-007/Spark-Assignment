@@ -1,0 +1,7 @@
+Department,EmpID,Name,Age,Salary,Location,Salary_Category,Age_Group
+Finance,5,Eva,40,6500,Chicago,High,Senior
+Finance,6,Frank,29,4800,Chicago,Low,Young
+HR,1,Alice,25,5000,New York,Medium,Young
+HR,4,David,28,5500,New York,Medium,Young
+IT,2,Bob,30,6000,San Francisco,Medium,Mid
+IT,3,Charlie,35,7000,San Francisco,High,Mid
